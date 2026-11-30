@@ -38,3 +38,7 @@
 .faq-more>details:last-child{border-bottom:0}
 
 footer>.wrap{flex-wrap:wrap}footer .footer-languages{gap:12px}footer .wrap>div{flex-wrap:wrap}
+
+/* Localize the caption embedded in the 596px sample while its counter animates. */
+.stitch-frame{position:relative;container-type:inline-size}
+.stitch-counter-label{position:absolute;left:5%;top:90.7%;width:52%;height:5.5%;display:flex;align-items:center;padding-left:2%;background:#fff9f1;color:#634858;font:700 3.36cqw/1 var(--sans)}
