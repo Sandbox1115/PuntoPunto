@@ -1,5 +1,13 @@
 # Current localization validation — v0.9.8.8.23.1
 
+[Italiano](LOCALIZATION_TEST_REPORT_IT.md)
+
+## Stitch Studio language checks · 30 November 2026
+
+The landing ships complete English and Italian HTML at `en/` and `it/`. The root supplies English on the first visit. The language menu changes the visible text, page title and URL. Explicit language routes take priority over a saved preference. The editor and information pages read the same browser language key. Landing tests compare static text with the runtime translations, check all eight answers and verify the canonical and alternate links.
+
+The sections below record previous editor releases.
+
 The release keeps existing IT/EN message and DMC-name regression suites, and adds the responsive craft interface with bilingual controls and typography attribution. Lora and Alegreya Sans include Italian accented glyphs. The historical report below records the earlier localization baseline; current release validation is recorded in `RELEASE_CHECKS.md`.
 
 # PuntoPunto v0.9.8.8.19 — IT/EN localization review report

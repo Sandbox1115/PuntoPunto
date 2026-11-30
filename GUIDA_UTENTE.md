@@ -1,12 +1,16 @@
-> **Mobile (v0.9.8.8.13):** nella home usa **Apri OXS** oppure **Apri PDF** per scegliere un file dal dispositivo; il trascinamento dei file resta disponibile su desktop.
-
 # Guida d’uso — PuntoPunto
+
+[English](USER_GUIDE_EN.md)
+
+## Dalla landing all’editor
+
+Apri la [Landing italiana](https://sandbox1115.github.io/PuntoPunto/it/) e premi **Apri l’editor**. Con **Guarda lo schema animato** vedi le crocette del fiore comparire un colore alla volta. Tocca una domanda per leggere la risposta e apri **Altre domande sull’app** per consultare tutte e otto le FAQ. Puoi salvare l’[editor](https://sandbox1115.github.io/PuntoPunto/editor.html) nei preferiti. Nella distribuzione offline apri il file `index.html` incluso nel pacchetto.
 
 PuntoPunto è gratuito, senza account e pensato per il punto croce. Le modifiche e i progressi restano nel browser; conserva sempre una copia esportata dei progetti.
 
 ## Avvio
 
-Apri `index.html` tramite un sito HTTPS o un server locale. Il selettore IT/EN nella testata cambia la lingua (italiano all’apertura iniziale). Per una prova rapida usa `esempio-fiore.oxs` o `esempio-schema-pdf.pdf`.
+La prima visita alla home apre la landing in inglese. La pagina italiana e il selettore della lingua permettono di passare all’italiano anche nell’editor. Per una prova rapida usa `esempio-fiore.oxs` o `esempio-schema-pdf.pdf`.
 
 ## Editor OXS
 

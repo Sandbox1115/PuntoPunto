@@ -44,6 +44,8 @@ def copy_source(src: Path, out: Path, *, offline: bool):
         rel=f.relative_to(src)
         if rel.as_posix() not in allowed: continue
         if offline:
+            if rel.parts[0] in {'en', 'it', 'stitch-studio'} or rel.as_posix() in {'index.html', 'sitemap.xml'}:
+                continue
             if rel.parts[0] in {'.github','qa'}: continue
             if rel.parts[0]=='vendor' and rel.as_posix() not in {'vendor/LICENSE-PDFJS.txt','vendor/pp-pdfjs-bridge.js','vendor/LICENSE-LORA.txt','vendor/LICENSE-ALEGREYASANS.txt','vendor/FONT_SOURCES.json'}: continue
         target=out/rel
@@ -52,6 +54,10 @@ def copy_source(src: Path, out: Path, *, offline: bool):
 
 
 def offline_index(src: Path, dest: Path):
+    (dest/'editor.html').rename(dest/'index.html')
+    for name in ('index.html', 'privacy.html', 'licenze.html'):
+        file = dest/name
+        file.write_text(file.read_text(encoding='utf-8').replace('href="editor.html"', 'href="index.html"'), encoding='utf-8')
     html=(dest/'index.html').read_text(encoding='utf-8')
     if 'id="pp-pdfjs-core"' in html: raise ValueError('Already an offline build')
     b64=lambda p:base64.b64encode(p.read_bytes()).decode('ascii')

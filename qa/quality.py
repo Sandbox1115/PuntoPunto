@@ -29,13 +29,14 @@ class HTMLAudit(HTMLParser):
             if attrs.get(key):self.labels.extend(attrs[key].split())
 
 def check(root:Path,mode:str,*,check_manifest=True)->bool:
+    editor_name = 'index.html' if mode == 'offline' else 'editor.html'
     failures=[];ok=0
     def valid(condition,description):
         nonlocal ok
         if condition:ok+=1
         else:failures.append(description)
     root=root.resolve()
-    for name in MANDATORY:valid((root/name).is_file(),'Missing '+name)
+    for name in [*MANDATORY, editor_name]:valid((root/name).is_file(),'Missing '+name)
     if failures:
         print('\n'.join('FAIL '+v for v in failures),file=sys.stderr);return False
     lock=json.loads((root/'ASSET_LOCK.json').read_text(encoding='utf-8'))
@@ -59,7 +60,7 @@ def check(root:Path,mode:str,*,check_manifest=True)->bool:
     css=(root/'fonts.css').read_text(encoding='utf-8')
     valid('http://' not in css and 'https://' not in css and '@import' not in css,'Remote font dependency')
     for desc in font_sources:valid(desc['path'] in css,'Unreferenced font '+desc['path'])
-    for name in ['index.html','privacy.html','licenze.html']:
+    for name in [editor_name,'privacy.html','licenze.html']:
         doc=(root/name).read_text(encoding='utf-8');audit=HTMLAudit();audit.feed(doc)
         valid(not audit.duplicates,'Duplicate DOM IDs in '+name+': '+str(audit.duplicates))
         valid(not audit.external_executable,'Remote executable resources in '+name)
@@ -73,7 +74,7 @@ def check(root:Path,mode:str,*,check_manifest=True)->bool:
             valid(referenced.exists(),f'Broken local {attr} in {name}: {value}')
         if name in ('privacy.html','licenze.html'):
             valid('data-pp-locale="it"' in doc and 'data-pp-locale="en"' in doc,'Missing bilingual legal content '+name)
-    index=(root/'index.html').read_text(encoding='utf-8');valid('VERSIONE 0.9.8.8.23.2.1' in index,'Wrong visible version in index')
+    index=(root/editor_name).read_text(encoding='utf-8');valid('VERSIONE 0.9.8.8.23.2.1' in index,'Wrong visible version in index')
     valid('data-pp-description-en=' in index,'Missing EN description')
     for name in ['privacy.html','licenze.html']:
         valid('0.9.8.8.23.2.1' in (root/name).read_text(encoding='utf-8'),'Wrong version '+name)

@@ -1,5 +1,11 @@
 # PuntoPunto security and dependency status — v0.9.8.8.23.2.1
 
+[Italiano](SECURITY_NOTES_IT.md)
+
+## Public landing and private project data
+
+Only the landing URLs are advertised in the sitemap. Search engines can read the static introduction, sample and FAQ. The editor, Privacy and Licenses keep their existing indexing directives. The landing loads its own images, scripts and locally licensed fonts. Its language selector stores a language code on the same origin as the editor. Indexing the site introduces no upload endpoint for OXS files, PDFs or saved progress.
+
 ## PDF.js upgraded
 
 - Mozilla PDF.js **6.4.299** has replaced 3.11.174 in both distributions. The original core and worker files are SHA-256 checked **before** they are executed as trusted blob-based ESM modules. No external CDN.

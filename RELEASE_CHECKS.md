@@ -1,5 +1,13 @@
 # Release checks — PuntoPunto 0.9.8.8.23.2.1
 
+[Italiano](RELEASE_CHECKS_IT.md)
+
+## Landing release · 30 November 2026
+
+The web package includes the root landing, both static language pages, the editor and its sample files. The offline build places the editor at its own index. Run the Python and Node suites, verify both package manifests and compare builds. Check the public URLs, language selector, editor buttons, images, demo, FAQs and legal links. A successful push alone does not establish that Pages serves the new content.
+
+The dates and figures below refer to earlier editor checks.
+
 Release date: 10 November 2026. Baseline: `f2eeef6ee46ae880b8b8f9f6d74c29f288d58f3a` (0.9.8.8.21.3). The project owner authorized publication of the reviewed 23.1 interface and typography.
 
 ## Validation scope

@@ -15,14 +15,14 @@ class TestSourceIntegrity(unittest.TestCase):
   self.assertEqual(metadata['version'],'0.9.8.8.23.2.1')
   self.assertEqual(set(metadata['assets']),{'vendor/pdf.mjs','vendor/pdf.worker.mjs','data/dmc-floss.json'})
  def test_csp_no_remote_script(self):
-  for name in ['index.html','privacy.html','licenze.html']:
+  for name in ['editor.html','privacy.html','licenze.html']:
    with self.subTest(name=name):
     audit=HTMLAudit();audit.feed((ROOT/name).read_text(encoding='utf8'))
     self.assertFalse(audit.external_executable)
     self.assertTrue(audit.csp)
     self.assertNotIn("'unsafe-eval'",audit.csp[0])
  def test_unique_dom_ids(self):
-  for name in ['index.html','privacy.html','licenze.html']:
+  for name in ['editor.html','privacy.html','licenze.html']:
    with self.subTest(name=name):
     audit=HTMLAudit();audit.feed((ROOT/name).read_text(encoding='utf8'))
     self.assertFalse(audit.duplicates)
@@ -36,7 +36,7 @@ class TestSourceIntegrity(unittest.TestCase):
   for name in ['privacy.html','licenze.html']:
    s=(ROOT/name).read_text();self.assertIn('data-pp-locale="it"',s);self.assertIn('data-pp-locale="en"',s)
  def test_versions_on_site(self):
-  for name in ['index.html','privacy.html','licenze.html']:
+  for name in ['editor.html','privacy.html','licenze.html']:
    self.assertIn('0.9.8.8.23.2.1',(ROOT/name).read_text())
 
 if __name__=='__main__': unittest.main()

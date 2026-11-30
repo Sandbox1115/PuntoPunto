@@ -67,11 +67,11 @@ test('Bulk actions never change codec, project serialization, locked DMC or exte
  assert.doesNotMatch(s,/fetch\s*\(|XMLHttpRequest|sendBeacon|localStorage|eval\s*\(/);
  assert.match(read('pdf-tracker.js'),/commitBulk\(/);
  assert.match(read('pdf-tracker.js'),/clearBulkUndo\(\);save\(\);draw\(\);/);
- assert.match(read('index.html'),/id="trackerUndoBulk"/);
- assert.match(read('index.html'),/id="trackerPaletteReplacement"/);
+ assert.match(read('editor.html'),/id="trackerUndoBulk"/);
+ assert.match(read('editor.html'),/id="trackerPaletteReplacement"/);
 });
 test('Mobile dropdown preserves existing button IDs, closing behavior and 44px touch targets',()=>{
- const html=read('index.html'),css=read('styles.css'),js=read('home-guide.js');
+ const html=read('editor.html'),css=read('styles.css'),js=read('home-guide.js');
  for(const id of ['openPDF','openFile','openProject','mobileFileMenu','mobileFileMenuToggle','mobileOpenOXS','mobileOpenPDF'])
   assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length,1);
  assert.match(js,/fileToggle\.addEventListener\('click'/);

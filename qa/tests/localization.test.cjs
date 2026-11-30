@@ -37,7 +37,7 @@ test('Legacy interpolated full sentences translate atomically, not by fragments'
   'OXS verified: 300 stitches and 12 threads. Visually compare it with the PDF.');
 });
 test('Text and tooltip bindings refresh on IT/EN/IT without duplicating content',()=>{
- const {t,doc,selectors}=engine();const label=new Node(),tooltip=new Node();selectors.push(label,tooltip);
+ const {t,doc,selectors}=engine();t.setLanguage('it');const label=new Node(),tooltip=new Node();selectors.push(label,tooltip);
  doc.body={nodeType:1,closest:()=>true};doc.head.querySelector=()=>({nodeType:3,parentElement:{closest:()=>true}});
  t.setText(label,'pdf.completionStats',{completed:2,stitches:7});
  t.setAttr(tooltip,'title','oxs.threadTooltip',{code:'DMC 310'});

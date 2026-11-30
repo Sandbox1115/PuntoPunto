@@ -1,5 +1,13 @@
 # PuntoPunto
 
+[Italiano](README_IT.md)
+
+## Start stitching
+
+Open the [English landing](https://sandbox1115.github.io/PuntoPunto/en/), then choose **Open the stitch tracker**. To go straight to a saved project, bookmark the [editor](https://sandbox1115.github.io/PuntoPunto/editor.html). The Italian landing is available from the language menu. The animation shows the sample chart being stitched. The FAQ explains how to digitize a PDF manually and export it as OXS.
+
+The public landing has separate English and Italian URLs, descriptive titles and a [sitemap](https://sandbox1115.github.io/PuntoPunto/sitemap.xml). Your project files and progress remain in your browser. The standalone offline package opens directly in the editor.
+
 **PuntoPunto** is a free, non-commercial browser-based workspace for cross-stitch enthusiasts. It can open OXS patterns, help track completed stitches, and let you manually digitize supported PDF patterns into OXS files. It does not require an account or collect project contents for profiling.
 
 > **Current release: v0.9.8.8.23.2.1.** Keep the original pattern and export regular progress backups. Verify generated OXS files against the source PDF.
@@ -14,7 +22,7 @@ The public beta is available at:
 
 **https://sandbox1115.github.io/PuntoPunto/**
 
-Use **Open OXS** for `.oxs` pattern files and **Open PDF** for PDF patterns. The landing-page drop zone accepts either format. The UI starts in Italian; use the **IT / EN** control to switch to English. You can try the two provided samples:
+Use **Open OXS** for `.oxs` pattern files and **Open PDF** for PDF patterns. The editor’s drop zone accepts either format. The first visit starts in English. Choose Italian in the language selector; the landing and editor share the preference when browser storage is available. You can try the two provided samples:
 
 - `esempio-fiore.oxs` — a sample cross-stitch pattern.
 - `esempio-schema-pdf.pdf` — a sample PDF for manual grid setup and digitization.
@@ -43,7 +51,7 @@ The site source files are publicly readable because they are served by GitHub Pa
 
 The repository contains the static application, two public samples, documentation, third-party notices and QA/build tooling. The Pages artifact includes only runtime files and required notices; QA, documentation, release reports and archives are not served. No account credentials, personal contact details, internal test artifacts, screenshots of user projects or private datasets are intended for publication.
 
-For deployment instructions see [GitHub Pages setup](PUBBLICAZIONE_GITHUB.md) and for changes see [CHANGELOG](CHANGELOG.md). For a QA-gated deployment choose **Settings → Pages → Source → GitHub Actions** and use the tested quality workflow. Do not assume the existing branch-based Pages workflow is gated by QA. The workflow generates `.nojekyll` in its runtime artifact; `_config.yml` excludes repository-only files from the legacy branch publisher as well. This repository is publicly accessible even if its link is shared only with invited testers.
+For deployment instructions see [GitHub Pages setup](PUBLISHING_EN.md) and for changes see [CHANGELOG](CHANGELOG.md). For a QA-gated deployment choose **Settings → Pages → Source → GitHub Actions** and use the tested quality workflow. Do not assume the existing branch-based Pages workflow is gated by QA. The workflow generates `.nojekyll` in its runtime artifact; `_config.yml` excludes repository-only files from the legacy branch publisher as well. This repository is publicly accessible even if its link is shared only with invited testers.
 
 ### Beta limitations
 

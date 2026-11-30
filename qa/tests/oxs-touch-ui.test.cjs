@@ -6,7 +6,7 @@ const path = require('node:path');
 const root = path.resolve(__dirname, '../..');
 const app = fs.readFileSync(path.join(root, 'app.js'),'utf8');
 const atelier = fs.readFileSync(path.join(root, 'atelier-ui.js'),'utf8');
-const index = fs.readFileSync(path.join(root, 'index.html'),'utf8');
+const index = fs.readFileSync(path.join(root, 'editor.html'),'utf8');
 
 test('OXS edit-only thread and stitch controls stay hidden by default', () => {
   assert.match(index, /class="[^"]*editor-edit-controls[^"]*hidden[^"]*" id="editControls"/);

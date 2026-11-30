@@ -1,5 +1,11 @@
 # PuntoPunto — Change log (English)
 
+[Italiano](CHANGELOG_IT.md)
+
+## 30 November 2026 · Bilingual Stitch Studio landing
+
+The project homepage now opens the [English landing](https://sandbox1115.github.io/PuntoPunto/en/); **Open the stitch tracker** takes the visitor to the [editor](https://sandbox1115.github.io/PuntoPunto/editor.html). English and Italian have separate indexable pages, reciprocal language links and a sitemap. The sample animation, DMC thread key and eight expandable FAQs introduce both OXS tracking and manual PDF digitization. The standalone edition opens directly in the editor.
+
 ## v0.9.8.8.23.2.1 — 11 November 2026 (OXS mobile/touch usability; published)
 
 - The OXS thread and stitch-type selector appears only in **Edit** mode, freeing canvas space while marking or navigating.

@@ -52,7 +52,8 @@ test('Language engine switches IT/EN and restores original, including full label
  load('i18n.js',win,{localStorage:storage,document:doc,CustomEvent,queueMicrotask:fn=>fn()});
  const t=win.PuntoPuntoI18n;
  const source='Cancella il punto nella casella';
- assert.equal(t.t(source),source);
+ assert.equal(t.t(source),'Erase the stitch in the cell');
+ t.setLanguage('it');assert.equal(t.t(source),source);
  t.setLanguage('en');assert.equal(t.t(source),'Erase the stitch in the cell');
  assert.equal(t.t('Schema a punto croce'),'Cross-stitch pattern');
  t.setLanguage('it');assert.equal(t.t(source),source);assert.equal(map.get('puntopunto.language'),'it');

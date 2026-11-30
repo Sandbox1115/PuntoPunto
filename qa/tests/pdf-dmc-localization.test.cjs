@@ -42,7 +42,7 @@ test('PDF results, legend and selected status use display helpers with no palett
  assert.match(js,/cat\.search\('',489\)/);
  assert.match(js,/state\.palette\.push\(\{code,color,brand,name\}\)/);
  assert.match(js,/palette:state\.palette/);
- assert.ok(src('index.html').indexOf('dmc-floss-names-it.js')<src('index.html').indexOf('pdf-tracker.js'));
+ assert.ok(src('editor.html').indexOf('dmc-floss-names-it.js')<src('editor.html').indexOf('pdf-tracker.js'));
 });
 test('No translations or remote resources embedded into the original locked DMC file',()=>{
  const locked=JSON.parse(src('ASSET_LOCK.json'));

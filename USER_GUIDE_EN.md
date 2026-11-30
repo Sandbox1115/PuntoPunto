@@ -1,6 +1,10 @@
-> **Mobile (v0.9.8.8.13):** from the home screen, tap **Open OXS** or **Open PDF** to choose a file from your device; drag-and-drop remains available on desktop.
-
 # PuntoPunto — User guide (English)
+
+[Italiano](GUIDA_UTENTE.md)
+
+## From the landing to the editor
+
+Visit the [English landing](https://sandbox1115.github.io/PuntoPunto/en/) and choose **Open the stitch tracker**. **Watch the sample chart** shows how the coloured stitches fill the grid. Open a question to read the answer, or expand **More questions about using the app** to see all eight. Bookmark the [editor](https://sandbox1115.github.io/PuntoPunto/editor.html) for your next stitching session. In the offline distribution, open the included `index.html` instead.
 
 ## Open your pattern
 
@@ -29,7 +33,7 @@ Personal digitization of third-party patterns is subject to applicable law and t
 
 ## Language
 
-The interface opens in Italian by default. Use the IT/EN selector to change languages; the choice is remembered by the browser when storage is available. Pattern titles, imported filenames and thread identifiers are not automatically translated.
+The interface opens in English on a first visit. A direct Italian landing link selects Italian. Use the IT/EN selector to change languages; the choice is remembered by the browser when storage is available. Pattern titles, imported filenames and thread identifiers are not automatically translated.
 
 ## Feedback and support
 

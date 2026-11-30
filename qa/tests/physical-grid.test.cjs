@@ -44,7 +44,7 @@ test('Exact stitch counts do not need rounding',()=>{
  assert.equal(result.cols,112);assert.equal(result.rows,168);assert.equal(result.rounded,false);
 });
 test('PDF form keeps existing cell mode and physical units separate',()=>{
- const html=file('index.html'),js=file('pdf-manual.js');
+ const html=file('editor.html'),js=file('pdf-manual.js');
  for(const key of ['pdfDimensionMode','pdfPhysicalWidth','pdfPhysicalHeight','pdfFabricDensity','pdfCellDimensions','pdfPhysicalDimensions'])assert.ok(html.includes(`id="${key}"`));
  assert.match(js,/GridSize\.derive\(ui\.dimensionMode\.value,ui\.physicalWidth\.value,ui\.physicalHeight\.value,ui\.fabricDensity\.value\)/);
  assert.match(js,/cols:grid\.cols,rows:grid\.rows,rect:\{\.\.\.state\.rect\}/);

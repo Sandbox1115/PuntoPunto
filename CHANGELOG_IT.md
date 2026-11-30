@@ -1,3 +1,11 @@
+# PuntoPunto · Cronologia delle modifiche
+
+[English](CHANGELOG.md)
+
+## 30 novembre 2026 · Landing bilingue Stitch Studio
+
+Il sito si apre sulla landing, in inglese al primo accesso. Dalla [Landing italiana](https://sandbox1115.github.io/PuntoPunto/it/), **Apri l’editor** porta all’[editor](https://sandbox1115.github.io/PuntoPunto/editor.html). Le pagine italiana e inglese hanno URL indicizzabili, collegamenti reciproci e sitemap. L’animazione, la legenda DMC e le otto FAQ presentano la marcatura OXS e la digitalizzazione manuale dei PDF. La versione offline apre direttamente l’editor.
+
 ## 0.9.8.8.23.2.1 — 11 novembre 2026 (usabilità OXS mobile e touch; pubblicata)
 
 - Il pannello **Filato / Tipo di punto** appare soltanto in modalità **Modifica**, lasciando più spazio allo schema nelle altre modalità.

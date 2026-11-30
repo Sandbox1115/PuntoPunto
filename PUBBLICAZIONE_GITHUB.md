@@ -1,5 +1,13 @@
 # Pubblicazione PuntoPunto — 0.9.8.8.23.2.1
 
+[English](PUBLISHING_EN.md)
+
+## Distribuzione della landing · 30 novembre 2026
+
+La radice apre la landing inglese alla prima visita. Le pagine `en/` e `it/` contengono l’intero testo in HTML. I pulsanti puntano a `editor.html`. La [sitemap](https://sandbox1115.github.io/PuntoPunto/sitemap.xml) contiene i due URL canonici. Dopo il rilascio si può indicarla a Google Search Console per monitorare la scansione.
+
+Il repository e la cartella `dist/github-pages` condividono gli stessi percorsi pubblici. L’elenco `qa/runtime-files.json` comprende anche le pagine e gli asset della landing. Durante la build offline l’editor diventa `index.html` e vengono aggiornati i collegamenti delle pagine informative.
+
 Repository: `Sandbox1115/PuntoPunto`, ramo `main`. Sito: https://sandbox1115.github.io/PuntoPunto/ . Pubblicazione della versione 0.9.8.8.23.2.1 autorizzata dal titolare l'11 novembre 2026. La release 23.1 è stata pubblicata il 10 novembre 2026.
 
 ## Preparazione e controlli

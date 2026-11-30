@@ -1142,8 +1142,8 @@ Object.assign(DICT, {
 });
 const LONG=Object.keys(DICT).filter(x=>x.length>=8 && !['PuntoPunto'].includes(x)).sort((a,b)=>b.length-a.length);
 const STORAGE='puntopunto.language';
-let language='it';
-try{if(localStorage.getItem(STORAGE)==='en')language='en';}catch(_){}
+let language='en';
+try{if(localStorage.getItem(STORAGE)==='it')language='it';}catch(_){}
 const sourceText=new WeakMap(), lastOutput=new WeakMap();
 const sourceAttrs=new WeakMap(), lastAttrs=new WeakMap();
 const attrs=['placeholder','title','aria-label','aria-roledescription','alt'];

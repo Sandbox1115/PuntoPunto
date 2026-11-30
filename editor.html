@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; img-src 'self' data: blob:; font-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; form-action 'self'; frame-src 'none'">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#a64d6c">
+  <meta name="description" content="Apri uno schema OXS, segna i punti ricamati e ritrova i tuoi progressi. Gratuito, senza account e con file privati." data-pp-description-it="Apri uno schema OXS, segna i punti ricamati e ritrova i tuoi progressi. Gratuito, senza account e con file privati." data-pp-description-en="Open an OXS pattern, mark completed stitches and track your progress. Free, no account, with private files.">
+  <title>PuntoPunto — il tuo schema, punto dopo punto</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pdf-assist.css">
+  <link rel="stylesheet" href="home-guide.css">
+  <link rel="stylesheet" href="studio.css">
+<script src="vendor/pp-pdfjs-bridge.js" defer></script>
+  <link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="atelier.css">
+<link rel="stylesheet" href="typography.css">
+<script src="typography.js" defer></script>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <a class="brand" id="homeBrand" href="editor.html" aria-label="PuntoPunto, pagina iniziale">
+      <span class="brand-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.50"><path stroke="#ffffff" d="M8.27 7.22l2.56 2.56M10.83 7.22l-2.56 2.56 M11.82 7.22l2.56 2.56M14.38 7.22l-2.56 2.56 M15.37 7.22l2.56 2.56M17.93 7.22l-2.56 2.56 M4.72 10.77l2.56 2.56M7.28 10.77l-2.56 2.56 M18.92 10.77l2.56 2.56M21.48 10.77l-2.56 2.56 M4.72 14.32l2.56 2.56M7.28 14.32l-2.56 2.56 M18.92 14.32l2.56 2.56M21.48 14.32l-2.56 2.56 M4.72 17.87l2.56 2.56M7.28 17.87l-2.56 2.56 M8.27 17.87l2.56 2.56M10.83 17.87l-2.56 2.56 M11.82 17.87l2.56 2.56M14.38 17.87l-2.56 2.56 M15.37 17.87l2.56 2.56M17.93 17.87l-2.56 2.56 M4.72 21.42l2.56 2.56M7.28 21.42l-2.56 2.56 M4.72 24.97l2.56 2.56M7.28 24.97l-2.56 2.56 M4.72 28.52l2.56 2.56M7.28 28.52l-2.56 2.56"/><path stroke="#ffffff" d="M27.27 13.22l2.56 2.56M29.83 13.22l-2.56 2.56 M30.82 13.22l2.56 2.56M33.38 13.22l-2.56 2.56 M34.37 13.22l2.56 2.56M36.93 13.22l-2.56 2.56 M23.72 16.77l2.56 2.56M26.28 16.77l-2.56 2.56 M37.92 16.77l2.56 2.56M40.48 16.77l-2.56 2.56 M23.72 20.32l2.56 2.56M26.28 20.32l-2.56 2.56 M37.92 20.32l2.56 2.56M40.48 20.32l-2.56 2.56 M23.72 23.87l2.56 2.56M26.28 23.87l-2.56 2.56 M27.27 23.87l2.56 2.56M29.83 23.87l-2.56 2.56 M30.82 23.87l2.56 2.56M33.38 23.87l-2.56 2.56 M34.37 23.87l2.56 2.56M36.93 23.87l-2.56 2.56 M23.72 27.42l2.56 2.56M26.28 27.42l-2.56 2.56 M23.72 30.97l2.56 2.56M26.28 30.97l-2.56 2.56 M23.72 34.52l2.56 2.56M26.28 34.52l-2.56 2.56"/></g></svg></span>
+      <span>Punto<span class="brand-accent">Punto</span><small>STITCH STUDIO</small></span>
+    </a>
+    <div class="topbar-actions">
+      <label class="pp-language-switch"><span>Lingua</span><select data-pp-language aria-label="Lingua del sito"><option value="it">IT</option><option value="en">EN</option></select></label>
+      <span class="privacy"><span class="privacy-dot"></span> I file restano sul tuo dispositivo</span>
+      <a class="legal-toplink pp-privacy-header-link" href="privacy.html" title="Come PuntoPunto tutela i tuoi dati">Privacy</a>
+      <a class="legal-toplink" href="licenze.html" title="Licenze delle librerie e dei dati DMC">Licenze</a>
+      <button class="btn btn-plain mobile-legend" id="toggleLegend" type="button" aria-label="Apri legenda" aria-controls="leftPanel" aria-expanded="false">☷ <span>Legenda</span></button>
+      <button class="btn btn-plain mobile-stats" id="toggleStats" type="button" aria-label="Apri progressi" aria-controls="rightPanel" aria-expanded="false">◷ <span>Progressi</span></button>
+      <button class="btn btn-outline pp-mobile-file-toggle" id="mobileFileMenuToggle" type="button" aria-label="Apri menu file" aria-expanded="false" aria-controls="mobileFileMenu">☰ <span>File</span></button>
+      <div class="pp-file-actions" id="mobileFileMenu" role="group" aria-label="Apri un file">
+        <button class="btn btn-soft" id="openPDF" type="button" aria-label="Apri PDF">▤ <span>Apri PDF</span></button>
+        <button class="btn btn-soft" id="openFile" type="button" aria-label="Apri OXS">▦ <span>Apri OXS</span></button>
+        <button class="btn btn-outline" id="openProject" type="button" aria-label="Apri progetto PDF" title="Riapri un progetto PDF PuntoPunto con il suo PDF e la digitalizzazione"><span class="project-open-icon" aria-hidden="true">▣</span><span class="project-open-label">Progetto PDF</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar left-panel" id="leftPanel" aria-label="Legenda del progetto">
+      <div class="sidebar-top">
+        <div class="section-topline"><span>IL TUO PROGETTO</span><button type="button" class="close-panel" data-close="left" aria-label="Chiudi legenda">×</button></div>
+        <h2>Legenda filati</h2>
+        <p id="paletteSummary" class="muted">Apri uno schema per vedere tutti i colori.</p>
+        <label class="searchbox"><span aria-hidden="true">⌕</span><input id="searchPalette" type="search" placeholder="Cerca DMC, nome, colore…" autocomplete="off" aria-label="Cerca un colore"></label>
+        <div class="legend-filter"><button id="showAllColors" class="chip active" type="button" aria-pressed="true">Tutti i colori</button><span id="filterInfo" class="filter-info"></span></div>
+      </div>
+      <div class="legend-list" id="legendList"><div class="empty-side">I tuoi filati appariranno qui, con quantità e avanzamento.</div></div>
+      <div class="legend-footer"><label class="eyebrow" for="filterKind">TIPO DI PUNTO</label><select id="filterKind" class="oxs-kind-filter" aria-label="Isola un tipo di punto"><option value="">Tutti i tipi di punto</option></select><span class="oxs-filter-hint">Combina questo filtro con un filato della legenda. Tocca un tipo qui sotto per isolarlo.</span><span class="eyebrow">SIMBOLOGIA</span><div id="stitchKinds" class="kind-list"><span class="muted">I tipi di punto presenti nello schema.</span></div></div>
+    </aside>
+
+    <main class="main-panel">
+      <div class="project-bar">
+        <div class="project-title"><span class="eyebrow">AREA DI LAVORO</span><h1 id="projectTitle">Il tuo prossimo ricamo</h1><p id="projectMeta">Carica un OXS o un PDF interattivo per iniziare a lavorare</p></div>
+        <div class="project-actions"><button class="btn btn-outline hidden" id="closeOXSProject" type="button">← Chiudi progetto e torna alla home</button><button class="btn btn-outline" id="exportOXS" type="button" disabled title="Scarica lo schema OXS per riaprirlo in futuro">↓ <span>Scarica OXS</span></button><button class="btn btn-outline" id="saveProgress" type="button" disabled title="Scarica un file JSON con i progressi">↥ <span>Esporta progressi</span></button><button class="btn btn-outline" id="loadProgress" type="button" disabled title="Carica un salvataggio JSON">↧ <span>Importa progressi</span></button></div>
+      </div>
+      <section class="stage" id="stage" aria-label="Schema a punto croce">
+        <div id="welcome" class="welcome">
+          <div class="welcome-inner">
+            <span class="hero-tag"><span class="sparkle">✦</span> IL RICAMO, SENZA COMPLICAZIONI</span>
+            <div class="hero-art" aria-hidden="true">
+              <div class="art-frame"><div class="art-grid" id="heroArt"></div></div>
+              <div class="hero-art-badges">
+                <div class="floating-label floating-left">✳ <span>Ogni punto conta</span></div>
+                <div class="floating-label floating-right">✓ <span>Progresso salvato</span></div>
+              </div>
+            </div>
+            <h2>Ogni grande progetto<br>nasce da <em>un punto.</em></h2>
+            <p>Apri il tuo schema OXS o PDF, segui i colori e tieni traccia di ogni crocetta. Tutto gratis, senza registrarti.</p>
+            <button type="button" id="openHomeGuide" class="btn btn-soft pp-home-help" aria-haspopup="dialog" aria-controls="homeGuide">ⓘ <span>Scopri come funziona PuntoPunto</span></button>
+            <div class="drop-area" id="dropArea" tabindex="0" role="button" aria-label="Trascina qui OXS o PDF; premi Invio per scegliere un OXS"><div class="drop-icon">↥</div><strong>Trascina qui il tuo file .oxs o .pdf</strong><span>oppure <span class="linklike">scegli un OXS</span> dal dispositivo; per i PDF usa «Apri PDF»</span></div>
+            <div class="pp-mobile-file-actions" role="group" aria-label="Scegli come aprire il tuo schema">
+              <p>Scegli come aprire il tuo schema</p>
+              <div class="pp-mobile-file-buttons">
+                <button type="button" id="mobileOpenOXS" class="btn btn-soft">▦ <span>Apri OXS</span></button>
+                <button type="button" id="mobileOpenPDF" class="btn btn-soft">▤ <span>Apri PDF</span></button>
+              </div>
+            </div>
+            <button type="button" id="welcomePDF" class="demo-link">Hai uno schema PDF? <strong>Aprilo sulla griglia interattiva →</strong></button>
+            <button type="button" id="openExample" class="demo-link">Non hai uno schema? <strong>Prova il progetto di esempio →</strong></button>
+            <button type="button" id="resumeLastPDF" class="demo-link hidden" title="Riapri l’ultimo PDF conservato sul dispositivo">↻ <strong>Riprendi ultimo PDF locale →</strong></button>
+          </div>
+        </div>
+        <div id="editor" class="editor hidden">
+          <div class="editor-toolbar">
+            <div class="tool-group" role="group" aria-label="Strumento di lavoro">
+              <button type="button" class="tool active" id="markTool" aria-pressed="true" title="Segna o deseleziona i punti. Se più punti si sovrappongono, scegli quello da completare; puoi anche usare Ctrl + clic per selezionare direttamente un punto speciale."><span>✎</span> Segna punti</button>
+              <button type="button" class="tool" id="panTool" aria-pressed="false" title="Sposta il disegno trascinando"><span>✥</span> Sposta</button>
+              <button type="button" class="tool" id="paintTool" aria-pressed="false" title="Inserisci o sostituisci un punto"><span>✳</span> Modifica</button>
+              <button type="button" class="tool" id="eraseTool" aria-pressed="false" title="Cancella il punto nella casella"><span>⌫</span> Cancella</button>
+              <button type="button" class="tool" id="restoreTool" aria-pressed="false" title="Ripristina il punto originale"><span>↺</span> Originale</button>
+            </div>
+            <div class="tool-group right-tools">
+              <button type="button" class="icon-btn" id="zoomOut" title="Riduci" aria-label="Riduci zoom">−</button><span id="zoomLabel" class="zoom-label">100%</span><button type="button" class="icon-btn" id="zoomIn" title="Ingrandisci" aria-label="Aumenta zoom">＋</button><button type="button" class="fit-btn" id="zoomFit">Adatta</button>
+              <button type="button" class="btn btn-outline pp-oxs-focus-toggle" id="toggleOXSFocus" aria-pressed="false" title="Nasconde pannelli e barre per mostrare lo schema a tutto schermo">⛶ Schermo ampio</button>
+              <label class="symbols-toggle"><input type="checkbox" id="showSymbols" checked><span>Simboli</span></label><label class="oxs-view-label" for="oxsViewMode">Vista <select id="oxsViewMode"><option value="color">Colori + simboli</option><option value="mono">Solo simboli</option></select></label>
+            </div>
+          </div>
+          <div class="editor-edit-controls hidden" id="editControls" aria-label="Opzioni di modifica dello schema">
+            <span class="edit-head">MODIFICA SCHEMA</span>
+            <label>Filato <select id="editColor" aria-label="Filato per i nuovi punti"></select></label>
+            <label>Tipo di punto <select id="editKind" aria-label="Tipo di punto da applicare">
+              <option value="full">Croce intera ×</option>
+              <option value="halfForward">Mezzo punto ╱</option><option value="halfBack">Mezzo punto ╲</option>
+              <option value="quarterNW">Quarto ◤ alto a sinistra</option><option value="quarterNE">Quarto ◥ alto a destra</option>
+              <option value="quarterSW">Quarto ◣ basso a sinistra</option><option value="quarterSE">Quarto ◢ basso a destra</option>
+              <option value="tentForward">Punto diagonale ╲•</option><option value="tentBack">Punto diagonale ╱•</option>
+              <option value="knot">Nodo francese •</option><option value="bead">Perlina ◆</option>
+            </select></label>
+            <button type="button" class="btn btn-outline" id="editUndo" disabled>↶ Annulla modifica</button>
+            <span class="edit-count" id="editChangeCount">Nessuna modifica allo schema</span>
+          </div>
+          <button type="button" id="exitOXSFocus" class="btn btn-soft pp-oxs-focus-restore" aria-hidden="true">☷ Mostra strumenti</button>
+          <div class="pp-oxs-workbar" id="oxsWorkbar" aria-label="Strumenti rapidi OXS">
+            <span class="pp-oxs-filter-status" id="oxsActiveFilters" aria-live="polite">Nessun filtro attivo</span>
+            <button type="button" class="pp-oxs-tiny-btn" id="oxsPendingOnly" aria-pressed="false">Solo da ricamare</button>
+            <button type="button" class="pp-oxs-tiny-btn" id="oxsClearFilters" disabled>✕ Azzera filtri</button>
+            <button type="button" class="pp-oxs-tiny-btn" id="oxsUndoMark" disabled>↶ Annulla segno</button>
+            <button type="button" class="pp-oxs-tiny-btn" id="oxsGoLast" disabled>◎ Ultimo punto</button>
+          </div>
+          <div id="canvasWrap" class="canvas-wrap" tabindex="0" role="group" aria-roledescription="griglia interattiva" aria-label="Griglia interattiva dello schema" aria-describedby="canvasHint oxsKeyboardHelp"><canvas id="patternCanvas"></canvas><div class="canvas-crosshair" id="hoverInfo" aria-hidden="true"></div><div id="stitchPicker" class="oxs-point-picker hidden" role="dialog" aria-labelledby="stitchPickerTitle" aria-describedby="stitchPickerProgress" aria-modal="false" tabindex="-1"><div class="oxs-picker-head"><span class="oxs-picker-title-group"><strong id="stitchPickerTitle">Quale punto vuoi segnare?</strong><span id="stitchPickerProgress" class="oxs-picker-count" aria-live="polite" aria-atomic="true"></span></span><button id="stitchPickerClose" type="button" aria-label="Chiudi selezione punti" class="oxs-picker-close">×</button></div><div id="stitchPickerList" class="oxs-picker-list" role="group" aria-label="Punti disponibili"></div><p class="oxs-picker-note">Seleziona un punto per cambiarne lo stato. Il pannello mostra tutti i punti presenti nella casella.</p></div></div>
+          <div class="canvas-footer"><span id="canvasHint">Tocca una casella per segnare un punto. Trascina per spostare lo schema, senza segnare altri punti.</span><span class="pp-oxs-keyboard-help" id="oxsKeyboardHelp">Tastiera: frecce per spostarti, Invio o Spazio per segnare, Esc per chiudere la scelta.</span><span id="coords">—</span></div><p class="pp-sr-only" id="oxsKeyboardStatus" role="status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+        <div id="pdfTracker" class="pp-tracker hidden" aria-label="PDF interattivo senza conversione">
+          <div class="pp-tracker-bar">
+            <strong>▤ PDF interattivo</strong>
+            <span id="trackerName" class="pp-tracker-name"></span>
+            <button type="button" class="btn btn-outline" id="trackerMinus" aria-label="Riduci zoom">−</button>
+            <span id="trackerZoomLabel">100%</span>
+            <button type="button" class="btn btn-outline" id="trackerPlus" aria-label="Aumenta zoom">＋</button>
+            <button type="button" class="btn btn-outline pp-mobile-action-toggle" id="trackerMobileActions" aria-controls="trackerActionsMenu" aria-expanded="false" aria-haspopup="true">⋯ Azioni</button>
+            <button type="button" class="btn btn-soft pp-mobile-thread-toggle" id="trackerMobileThreads" aria-expanded="false" aria-controls="trackerControlPanel">☷ Filati</button>
+            <button type="button" class="btn btn-outline" id="trackerExportProject">↓ Salva progetto</button>
+            <div class="pp-tracker-actions-menu" id="trackerActionsMenu">
+            <button type="button" class="btn btn-outline" id="trackerTutorial" title="Guida rapida all’editor PDF">ⓘ Come funziona</button><button type="button" class="btn btn-outline" id="trackerImportProject">↥ Apri progetto</button><button type="button" class="btn btn-outline" id="trackerExportOXS" disabled>↓ Esporta OXS</button><button type="button" class="btn btn-outline" id="trackerExport">↓ Progressi JSON</button>
+            <button type="button" class="btn btn-outline" id="trackerImport">↥ Importa JSON</button><button type="button" class="btn btn-outline" id="trackerFocus" aria-pressed="false" title="Espandi la vista di lavoro PDF">⛶ Schermo ampio</button>
+            <button type="button" class="btn btn-outline" id="trackerClose">Chiudi</button></div>
+          </div>
+          <div class="pp-tracker-details"><span id="trackerCount">0 di 0 caselle segnate</span><span>PDF originale come riferimento · definisci i punti senza alterare il tracciamento dei completati.</span></div><details class="pp-rights-notice"><summary>ⓘ Esportazione OXS e diritti sugli schemi di terzi</summary><p>PuntoPunto è uno strumento gratuito e non commerciale per seguire e completare i propri ricami. La digitalizzazione e l’esportazione di schemi PDF di terzi sono destinate all’uso personale, nei limiti consentiti dalle licenze e dalla legge applicabile. La conversione non trasferisce diritti d’autore: pubblicare, condividere o rivendere file OXS derivati da opere altrui può richiedere l’autorizzazione dei titolari. L’utente risponde dell’impiego dei materiali importati ed esportati; PuntoPunto non autorizza né promuove distribuzioni o vendite non consentite. <a href="licenze.html" target="_blank" rel="noopener">Licenze e informazioni</a>.</p></details>
+          <div class="pp-mobile-quick-tools" id="trackerMobileTools" role="group" aria-label="Strumenti rapidi PDF">
+            <button type="button" class="pp-mobile-tool is-active" data-mobile-tool="progress" aria-pressed="true">✓ <span>Avanzamento</span></button>
+            <button type="button" class="pp-mobile-tool" data-mobile-tool="stitch" aria-pressed="false">× <span>Punti</span></button>
+            <button type="button" class="pp-mobile-tool" data-mobile-tool="empty" aria-pressed="false">□ <span>Vuota</span></button>
+            <button type="button" class="pp-mobile-tool" data-mobile-tool="unknown" aria-pressed="false">? <span>Non definita</span></button>
+          </div>
+          <button type="button" class="pp-mobile-panel-backdrop" id="trackerMobilePanelBackdrop" aria-label="Chiudi il pannello filati" tabindex="-1"></button>
+          <div class="pp-c-legend" id="trackerControlPanel"><div class="pp-mobile-panel-header"><strong>Filati e digitalizzazione</strong><button type="button" class="btn btn-outline" id="trackerMobilePanelClose" aria-label="Chiudi pannello filati">✕ Chiudi</button></div><div class="pp-c-legend-head"><strong>Legenda e digitalizzazione · manuali</strong><span id="trackerLegendInfo">Scegli il filato e il tipo di punto da assegnare.</span><button type="button" id="trackerCollapse" class="btn btn-outline pp-collapse-btn" aria-expanded="true" aria-controls="trackerCatalogWrap">▴ Riduci pannello filati</button></div><div id="trackerCatalogWrap" class="pp-tracker-catalog-wrap">
+            <div class="pp-thread-catalog">
+              <div class="pp-thread-catalog-top"><label>Origine del filato <select id="trackerThreadSource"><option value="dmc">Catalogo DMC</option><option value="custom">Colore personalizzato</option></select></label><span>Il codice identifica il filato; i colori visualizzati sono indicativi.</span></div>
+              <div id="trackerDMCFields" class="pp-catalog-form"><label for="trackerDMCQuery">Cerca codice DMC o nome</label><input id="trackerDMCQuery" type="search" placeholder="Es. 310, 666, Blanc, violet…" autocomplete="off" aria-describedby="trackerDMCStatus"><button id="trackerAddDMC" class="btn btn-soft" type="button" disabled>+ Aggiungi DMC</button><span id="trackerDMCStatus" role="status" aria-live="polite">Caricamento del catalogo…</span><div id="trackerDMCResults" class="pp-dmc-results" aria-label="Risultati catalogo DMC"></div></div>
+              <div id="trackerCustomFields" class="pp-catalog-form hidden"><label for="trackerThreadCode">Codice personalizzato</label><input id="trackerThreadCode" type="text" placeholder="Es. MIO-01" maxlength="40"><label for="trackerCustomName">Descrizione (facoltativa)</label><input id="trackerCustomName" type="text" maxlength="100" placeholder="Es. Lana avorio"><label for="trackerThreadColor">Colore indicativo</label><input id="trackerThreadColor" type="color" value="#333333"><button type="button" id="trackerAddThread" class="btn btn-outline">+ Aggiungi personalizzato</button></div>
+              <a class="pp-thread-licence" href="licenze.html" target="_blank" rel="noopener">Fonti e licenze dei colori ↗</a>
+            </div>
+            </div><div class="pp-c-legend-actions pp-digital-tools">
+              <label><input type="radio" name="trackerTool" value="progress" checked> ✓ Segna completamento</label>
+              <label><input type="radio" name="trackerTool" value="stitch"> × Assegna punto e filato</label>
+              <label><input type="radio" name="trackerTool" value="empty"> □ Vuota confermata</label>
+              <label><input type="radio" name="trackerTool" value="unknown"> ? Da definire</label>
+              <label>Tipo di punto <select id="trackerKind"><option value="full">Croce intera</option><option value="halfForward">Mezza croce ╱</option><option value="halfBack">Mezza croce ╲</option><option value="quarterNW">Quarto ◤ alto a sinistra</option><option value="quarterNE">Quarto ◥ alto a destra</option><option value="quarterSW">Quarto ◣ basso a sinistra</option><option value="quarterSE">Quarto ◢ basso a destra</option><option value="tentForward">Punto diagonale ╲•</option><option value="tentBack">Punto diagonale ╱•</option><option value="knot">Nodo francese</option><option value="bead">Perlina</option></select></label>
+              <div id="trackerQuarterPicker" class="pp-quarter-picker hidden" role="group" aria-label="Orientamento del quarto di punto"><span class="pp-quarter-heading">Angolo del quarto:</span><button type="button" class="pp-quarter-button" data-quarter="quarterNW" aria-label="Quarto alto a sinistra" aria-pressed="false"><svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" focusable="false"><rect x="2" y="2" width="36" height="36" rx="3" fill="none" stroke="currentColor" stroke-opacity=".20"/><path d="M20 20 L8 8" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="8" cy="8" r="4.2" fill="currentColor"/></svg><span>Alto sinistra</span></button><button type="button" class="pp-quarter-button" data-quarter="quarterNE" aria-label="Quarto alto a destra" aria-pressed="false"><svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" focusable="false"><rect x="2" y="2" width="36" height="36" rx="3" fill="none" stroke="currentColor" stroke-opacity=".20"/><path d="M20 20 L32 8" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="8" r="4.2" fill="currentColor"/></svg><span>Alto destra</span></button><button type="button" class="pp-quarter-button" data-quarter="quarterSW" aria-label="Quarto basso a sinistra" aria-pressed="false"><svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" focusable="false"><rect x="2" y="2" width="36" height="36" rx="3" fill="none" stroke="currentColor" stroke-opacity=".20"/><path d="M20 20 L8 32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="8" cy="32" r="4.2" fill="currentColor"/></svg><span>Basso sinistra</span></button><button type="button" class="pp-quarter-button" data-quarter="quarterSE" aria-label="Quarto basso a destra" aria-pressed="false"><svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" focusable="false"><rect x="2" y="2" width="36" height="36" rx="3" fill="none" stroke="currentColor" stroke-opacity=".20"/><path d="M20 20 L32 32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="4.2" fill="currentColor"/></svg><span>Basso destra</span></button></div><div class="pp-tracker-mode-buttons" role="group" aria-label="Strumenti rapidi di digitalizzazione">
+                <button type="button" id="trackerClearTool" class="btn btn-outline">Solo avanzamento</button>
+                <button type="button" id="trackerEraseThread" class="btn btn-outline">Torna a non definita</button>
+              </div>
+            </div>
+            <div class="pp-digital-summary"><strong id="trackerDigitalStats">0 caselle definite</strong><button type="button" class="btn btn-outline" id="trackerMarkEmpty">Conferma tutte le altre come vuote</button><button type="button" class="btn btn-outline" id="trackerFillWhite">Riempi celle non colorate di bianco</button><button type="button" class="btn btn-outline" id="trackerUndoBulk" disabled>Annulla ultima operazione globale</button><span id="trackerProjectStatus" aria-live="polite">Salvataggio locale automatico · esporta periodicamente un backup</span></div>
+            <div id="trackerLegendList" class="pp-c-legend-list" aria-label="Filati disponibili"></div>
+            <section id="trackerPaletteEditor" class="pp-palette-manager hidden" aria-labelledby="trackerPaletteEditorTitle">
+              <strong id="trackerPaletteEditorTitle">Gestisci filato</strong>
+              <p id="trackerPaletteEditorInfo">Per sostituire con un nuovo filato, aggiungilo prima dal catalogo DMC o dai colori personalizzati.</p>
+              <label for="trackerPaletteReplacement">Sostituisci con un filato già presente</label>
+              <select id="trackerPaletteReplacement"></select>
+              <div class="pp-palette-buttons"><button type="button" id="trackerPaletteApply" class="btn btn-soft">Sostituisci in tutto il progetto</button><button type="button" id="trackerPaletteDelete" class="btn btn-outline">Elimina filato</button><button type="button" id="trackerPaletteCancel" class="btn btn-outline">Chiudi</button></div>
+            </section><p class="pp-tracker-compact-note">Per cambiare filato, espandi il pannello. Gli strumenti di digitalizzazione rimangono disponibili.</p></div>
+          <div class="pp-tracker-scroller" id="trackerScroller"><div class="pp-tracker-page" id="trackerPage"><canvas id="trackerImage"></canvas><canvas id="trackerGrid"></canvas></div></div>
+          <input hidden type="file" id="trackerJSON" accept="application/json,.json"><input hidden type="file" id="trackerProjectFile" accept=".json,.puntopunto.json,application/json">
+        </div>
+      </section>
+      <nav id="oxsMobileQuickNav" class="pp-oxs-mobile-quick hidden" aria-label="Pannelli del progetto OXS">
+        <button class="btn btn-soft" id="oxsJumpCanvas" type="button" aria-controls="stage">▦ <span>Schema</span></button>
+        <button class="btn btn-soft" id="oxsJumpProgress" type="button" aria-controls="rightPanel">◷ <span>Avanzamento</span></button>
+        <button class="btn btn-soft" id="oxsJumpThreads" type="button" aria-controls="leftPanel">☷ <span>Filati e filtri</span></button>
+      </nav>
+      <section id="oxsMobileInsights" class="pp-oxs-mobile-insights hidden" aria-label="Avanzamento e filati sotto lo schema OXS"></section>
+      <footer class="bottomline"><span>✳ Fatto con cura per chi ama ricamare · <a href="licenze.html">Licenze e attribuzioni</a></span><span>Gratuito · Senza account · <a href="privacy.html">Privacy</a> · <a href="https://github.com/Sandbox1115/PuntoPunto/issues" target="_blank" rel="noopener noreferrer">Feedback e assistenza</a></span></footer>
+    </main>
+
+    <aside class="sidebar right-panel" id="rightPanel" aria-label="Avanzamento del progetto">
+      <div class="section-topline"><span>IL TUO AVANZAMENTO</span><button type="button" class="close-panel" data-close="right" aria-label="Chiudi progressi">×</button></div>
+      <h2>Punto dopo punto.</h2>
+      <p class="muted">Ogni crocetta ti avvicina al risultato.</p>
+      <div class="progress-card"><div class="donut" id="donut"><div class="donut-inner"><strong id="percentDone">0%</strong><span>completato</span></div></div><div class="progress-total"><div><strong id="totalDone">0</strong><span>punti completati</span></div><div><strong id="totalRemaining">0</strong><span>ancora da ricamare</span></div></div></div>
+      <div class="details-card"><span class="eyebrow">DETTAGLI SCHEMA</span><div class="detail-row"><span>Dimensioni</span><strong id="dimensions">—</strong></div><div class="detail-row"><span>Colori</span><strong id="colorCount">—</strong></div><div class="detail-row"><span>Punti totali</span><strong id="stitchCount">—</strong></div><div class="detail-row"><span>Ultimo salvataggio</span><strong id="lastSaved">—</strong></div></div>
+      <div class="tips"><span class="tips-icon">✦</span><div><strong>Un piccolo consiglio</strong><p>Seleziona un colore nella legenda per isolare le crocette di quel filato. È più semplice non perdere il segno!</p></div></div>
+      <button type="button" class="reset-link" id="resetProgress" disabled>↺ Ricomincia il tracciamento</button>
+    </aside>
+  </div>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<input type="file" id="oxsInput" accept=".oxs,.xml,text/xml,application/xml" hidden>
+<input type="file" id="progressInput" accept=".json,application/json" hidden>
+<input type="file" id="pdfInput" accept=".pdf,application/pdf" hidden><input type="file" id="projectInput" accept=".json,.puntopunto.json,application/json" hidden>
+
+<!-- v0.9.1: griglia manuale PDF e digitalizzazione progressiva; nessun riconoscimento automatico. -->
+<div class="pp-pdf-overlay hidden" id="pdfOverlay" role="dialog" aria-modal="true" aria-labelledby="pdfTitle" aria-describedby="pdfStatus">
+  <div class="pp-pdf-dialog pp-manual-dialog">
+    <div class="pp-pdf-heading">
+      <div><span class="eyebrow">PDF INTERATTIVO · VERSIONE 0.9.8.8.23.2.1</span>
+        <h2 id="pdfTitle">Imposta la griglia del tuo schema</h2>
+        <p id="pdfFilename" class="muted">Seleziona la pagina del diagramma. Le dimensioni della griglia le scegli tu.</p>
+      </div>
+      <button id="pdfClose" class="pp-pdf-close" type="button" aria-label="Chiudi">×</button>
+    </div>
+    <div class="pp-pdf-body">
+      <div class="pp-pdf-disclaimer">
+        <strong>Il PDF resta originale.</strong> Nessun riconoscimento automatico: allinea la griglia e definisci manualmente punti e filati.
+        Quando tutte le caselle saranno state definite, potrai esportare un OXS verificato rispetto ai dati inseriti.
+      </div>
+      <div class="pp-manual-steps" aria-label="Passaggi per importare il PDF">
+        <span>1 · Pagina</span><span>2 · Area della griglia</span><span>3 · Dimensioni / punti</span><span>4 · Conferma</span>
+      </div>
+      <div class="pp-pdf-fields pp-manual-fields">
+        <label>Pagina del diagramma <select id="pdfPage" aria-label="Pagina PDF"></select></label>
+        <label class="pp-grid-unit-label">Dimensioni fornite come
+          <select id="pdfDimensionMode" aria-label="Unità delle dimensioni del progetto">
+            <option value="cells">Colonne × righe (punti)</option>
+            <option value="cm">Centimetri (cm)</option>
+            <option value="in">Pollici (in)</option>
+          </select>
+        </label>
+        <div id="pdfCellDimensions" class="pp-grid-dimension-group">
+          <label>Colonne <input id="pdfCols" type="number" min="1" max="600" step="1" placeholder="Es. 59" required></label>
+          <label>Righe <input id="pdfRows" type="number" min="1" max="600" step="1" placeholder="Es. 55" required></label>
+        </div>
+        <div id="pdfPhysicalDimensions" class="pp-grid-dimension-group hidden" aria-label="Dimensioni fisiche del disegno">
+          <label><span id="pdfPhysicalWidthLabel">Larghezza disegno (cm)</span> <input id="pdfPhysicalWidth" type="text" inputmode="decimal" placeholder="Es. 24,5" autocomplete="off"></label>
+          <label><span id="pdfPhysicalHeightLabel">Altezza disegno (cm)</span> <input id="pdfPhysicalHeight" type="text" inputmode="decimal" placeholder="Es. 16" autocomplete="off"></label>
+          <label><span id="pdfFabricDensityLabel">Punti/cm del tessuto</span> <input id="pdfFabricDensity" type="text" inputmode="decimal" placeholder="Es. 5,5" autocomplete="off"></label>
+        </div>
+        <span id="pdfCellInfo" class="pp-manual-cell-info" aria-live="polite">Specifica il numero di colonne e righe dello schema originale.</span>
+        <p id="pdfPhysicalHint" class="pp-grid-physical-hint hidden">La misura del disegno e la densità Aida producono una stima dei punti. Verifica che la griglia coincida con il diagramma stampato prima di confermare.</p>
+      </div>
+      <p id="pdfStatus" class="pp-pdf-status" role="status" aria-live="polite">Apri un PDF per iniziare.</p>
+      <div class="pp-manual-guide">Trascina su una zona esterna al rettangolo per selezionare la griglia. <strong>Trascina i quattro angoli</strong> per correggerla, oppure <strong>trascina l'interno</strong> per spostarla. Le linee appaiono dopo aver impostato righe e colonne.</div>
+      <div class="pp-pdf-preview pp-manual-preview" id="pdfPreviewShell" aria-label="Anteprima del PDF. Trascina i quattro angoli della selezione per allineare la griglia.">
+        <div class="pp-pdf-page"><canvas id="pdfPreview"></canvas><canvas id="pdfGridOverlay"></canvas></div>
+      </div>
+      <details class="pp-manual-precise"><summary>Regolazione precisa dell'area (percentuale della pagina)</summary>
+        <div class="pp-pdf-crop">
+          <label>Sinistra % <input id="pdfLeft" type="number" min="0" max="99.9" step="0.1"></label>
+          <label>Alto % <input id="pdfTop" type="number" min="0" max="99.9" step="0.1"></label>
+          <label>Larghezza % <input id="pdfWidth" type="number" min="0.1" max="100" step="0.1"></label>
+          <label>Altezza % <input id="pdfHeight" type="number" min="0.1" max="100" step="0.1"></label>
+        </div>
+      </details>
+    </div>
+    <div class="pp-pdf-footer">
+      <span class="pp-manual-review" id="pdfReview">Controlla che la prima e l’ultima linea coincidano con la griglia stampata.</span>
+      <button type="button" class="btn btn-outline" id="pdfCancel">Annulla</button>
+      <button type="button" class="btn btn-soft" id="pdfConfirm" disabled>Conferma griglia e apri →</button>
+    </div>
+  </div>
+</div>
+
+<div class="pp-tutorial-overlay hidden" id="pdfTutorial" role="dialog" aria-modal="true" aria-labelledby="pdfTutorialTitle">
+  <div class="pp-tutorial-card">
+    <button type="button" class="pp-pdf-close" id="pdfTutorialClose" aria-label="Chiudi guida">×</button>
+    <span class="eyebrow">GUIDA RAPIDA · PDF INTERATTIVO</span><h2 id="pdfTutorialTitle">Dal PDF al tuo schema OXS</h2>
+    <ol><li><strong>Imposta la griglia:</strong> scegli pagina, area, colonne e righe e controlla che la sovrapposizione sia precisa.</li>
+      <li><strong>Crea la legenda:</strong> cerca un codice DMC nel catalogo oppure aggiungi un filato personalizzato; scegli il tipo di punto e assegna le caselle.</li>
+      <li><strong>Conferma i vuoti:</strong> le caselle sono «punto», «vuota» o «da definire». Nessuna casella incerta può essere ignorata in un OXS completo.</li>
+      <li><strong>Segna ciò che hai ricamato:</strong> «Segna completamento» non cambia il contenuto dello schema.</li>
+      <li><strong>Salva e riapri:</strong> «Salva progetto» include anche il PDF; «Progressi JSON» salva le annotazioni per lo stesso PDF.</li>
+      <li><strong>Esporta OXS:</strong> disponibile quando tutte le caselle del progetto sono state definite con gli strumenti a disposizione. Anche gli spazi bianchi dovranno essere segnalati. Il file viene riletto e confrontato con i tuoi dati; non certifica che tu abbia interpretato correttamente il disegno originale. Per schemi di terzi, usa il file solo nei limiti autorizzati: non pubblicare o rivendere conversioni senza i diritti necessari.</li></ol>
+    <p class="pp-tutorial-note">Se il PDF indica la dimensione del disegno in cm o pollici, scegli l’unità corrispondente e inserisci anche la densità Aida (punti/cm o ct). I punti sono stimati per arrotondamento: verifica sempre la griglia stampata.</p>
+    <p class="pp-tutorial-note">Il PDF è il riferimento visivo. I punti speciali non digitalizzati (ad esempio linee di backstitch) non vengono ricostruiti automaticamente: non dichiarare fedele un progetto che ne contiene ancora.</p>
+    <button type="button" class="btn btn-soft" id="pdfTutorialDone">Ho capito</button>
+  </div>
+</div>
+<div class="pp-home-guide-overlay hidden" id="homeGuide" role="dialog" aria-modal="true" aria-labelledby="homeGuideTitle" aria-describedby="homeGuideIntro">
+  <div class="pp-home-guide-card" tabindex="-1">
+    <button id="homeGuideClose" type="button" class="pp-pdf-close pp-home-guide-x" aria-label="Chiudi la guida">×</button>
+    <span class="eyebrow">BENVENUTO IN PUNTOPUNTO</span>
+    <h2 id="homeGuideTitle">Dall'apertura dello schema all'ultima crocetta</h2>
+    <p id="homeGuideIntro">PuntoPunto è un editor e un tracciatore gratuito per il punto croce: lavora nel browser, senza account. Ecco cosa puoi fare e come iniziare.</p>
+    <div class="pp-home-guide-sections">
+      <section><h3>1 · Apri uno schema OXS</h3><p>Premi <strong>Apri OXS</strong> e seleziona un file <code>.oxs</code> (oppure usa il progetto di esempio). Da computer puoi anche trascinarlo sulla home.</p><p>Nell'editor seleziona <strong>Segna punti</strong> e tocca le caselle per registrare le crocette ricamate. Se ci sono punti sovrapposti, scegli quello giusto. Usa due dita per ingrandire, ridurre o spostare la vista su smartphone; un dito continua a segnare i punti. Puoi anche nascondere la UI con <strong>Nascondi interfaccia</strong> per concentrarti sullo schema, riaprendola con <strong>Mostra strumenti</strong>. Su smartphone scorri sotto lo schema per <strong>Avanzamento</strong> e <strong>Filati e filtri</strong>, oppure usa i due pulsanti grandi sotto il disegno. Usa <strong>Sposta</strong> e lo zoom per navigare, la legenda per filtrare i filati, <strong>Vista</strong> per cambiare la rappresentazione e <strong>Modifica / Cancella / Originale</strong> per correggere lo schema.</p></section>
+      <section><h3>2 · Lavora su un PDF</h3><p>Premi <strong>Apri PDF</strong>, seleziona la pagina con il diagramma, delimita l'area dello schema e indica il numero reale di righe e colonne. Correggi la griglia fino ad allinearla ai quadretti originali, poi confermala.</p><p>Nell'editor PDF crea la legenda scegliendo i colori DMC o aggiungendo filati personalizzati; seleziona tipo di punto e casella per digitalizzare. Ogni casella deve essere classificata come <strong>punto, vuota o non definita</strong>. La funzione di completamento è separata dai dati dello schema. Non c'è riconoscimento automatico della legenda o dei simboli: il PDF è il riferimento visivo.</p></section>
+      <section><h3>3 · Salva ed esporta correttamente</h3><p>Per un OXS usa <strong>Esporta progressi</strong> per scaricare il JSON da conservare insieme al file originale; <strong>Scarica OXS</strong> esporta invece lo schema con le eventuali modifiche, non sostituisce il backup dei progressi.</p><p>Per un PDF usa <strong>Salva progetto</strong> per esportare un JSON comprensivo del PDF e della digitalizzazione; <strong>Progressi JSON</strong> contiene le annotazioni per quel PDF. <strong>Esporta OXS</strong> si attiva solo dopo aver definito tutte le caselle, comprese quelle vuote. Il controllo tecnico non certifica la fedeltà allo schema stampato e non ricostruisce automaticamente tutti i punti speciali.</p></section>
+      <section><h3>4 · Riprendi e chiudi un lavoro</h3><p>Puoi importare i progressi JSON riferiti allo stesso OXS, riaprire un progetto PDF JSON e, quando disponibile, riprendere il PDF archiviato localmente. I browser possono limitare o cancellare i salvataggi automatici: <strong>esporta periodicamente un backup</strong>. Prima di chiudere un progetto o tornare alla home, controlla di aver salvato.</p></section>
+      <section><h3>5 · Privacy, diritti e assistenza</h3><p>I file vengono elaborati nel browser, senza account PuntoPunto. L'hosting può registrare dati tecnici di accesso: leggi la pagina <a href="privacy.html">Privacy</a>. Per gli schemi di terzi rispetta il copyright e le condizioni d'uso: la conversione non concede diritti di distribuzione. Consulta <a href="licenze.html">Licenze</a>.</p><p>Per problemi e suggerimenti usa <a href="https://github.com/Sandbox1115/PuntoPunto/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>: le segnalazioni sono pubbliche, quindi non inserire informazioni o file riservati.</p></section>
+    </div>
+    <div class="pp-home-guide-footer"><span>Puoi riaprire questa guida in qualsiasi momento dalla home.</span><button type="button" class="btn btn-soft" id="homeGuideDone">Ho capito, inizia</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="i18n.js" defer></script>
+<script src="storage-safe.js" defer></script>
+<script src="pdf-project-store.js" defer></script>
+<script src="stitch-visuals.js" defer></script>
+<script src="pattern-edit.js" defer></script>
+<script src="oxs-floss-names.js" defer></script>
+<script src="fabric-renderer.js" defer></script>
+<script src="app.js" defer></script>
+<script src="pdf-grid-size.js" defer></script>
+<script src="pdf-manual.js" defer></script>
+<script src="pdf-project-codec.js" defer></script>
+<script src="dmc-catalog.js" defer></script>
+<script src="dmc-floss-names-it.js" defer></script>
+<script src="pdf-palette-ops.js" defer></script>
+<script src="pdf-tracker.js" defer></script>
+<script src="home-guide.js" defer></script>
+<script src="studio-ui.js" defer></script>
+<script src="atelier-ui.js" defer></script>
+
+</body>
+</html>
